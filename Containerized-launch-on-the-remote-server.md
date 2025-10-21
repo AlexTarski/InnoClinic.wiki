@@ -3,9 +3,10 @@
 ### Install Docker [Buildx](https://docs.docker.com/reference/cli/docker/buildx/) (if necessary)
 
 ### Make a copy of the original _`docker-compose.yml`_ file
-Place it to your remote machine and work only with that copy. **Do not modify the original file!**
+Place it to your remote machine and work only with that copy.
 
-The current version is configured for the CD pipeline. We strongly recommend preserving the original file structure in your copy. Don’t forget to update the reference to your file in the docker compose command listed below.
+> [!CAUTION]
+> **Do not modify the original file!** It is configured for the CD pipeline. We strongly recommend preserving the original file structure in your copy. Don’t forget to update the reference to your file in the docker compose command listed below.
 
 ### Make a copy of the _`.env.example`_ file
 Rename it to the _`.env.local`_ and place it to your remote machine to provide the _`docker-compose.yml`_ file with the necessary variables. Replace the placeholder values with real ones inside it.
