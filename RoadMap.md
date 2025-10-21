@@ -21,7 +21,7 @@
 :white_check_mark: Photos storage<br>
 
 # Plans
-### Implement Profiles API
+## Implement Profiles API
 - View doctors
 - Create patient’s profile
 - Create doctor’s profile
