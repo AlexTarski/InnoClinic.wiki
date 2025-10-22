@@ -28,7 +28,8 @@ So that your DNS names resolve to the correct IP address.
 ### Obtain valid SSL certificates for your DNS names
 This is required to enable secure HTTPS communication between SPAs and APIs
 
-### Build images and push them to your remote image repository (DockerHub / GitHub Container Registry (GHCR))
+### Build images
+And push them to your remote image repository (DockerHub / GitHub Container Registry (GHCR))
 - For each API (run from the repository root folder):
 ``` bash
 docker buildx build --push -f InnoClinic.API_NAME.API/Dockerfile -t YOU_REMOTE_REPOSITORY/innoclinic-API_NAME-api .
