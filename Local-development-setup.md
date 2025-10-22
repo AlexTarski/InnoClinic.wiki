@@ -20,7 +20,7 @@ Microsoft Visual Studio, JetBrains Rider, etc.
 - Add connection strings to User Secrets Storage (for your local databases and other projects)
 - Request additional credentials from team members, such as SMTP server credentials (if necessary)
 
-### Generate SSL certificates for local development
+### Generate SSL certificates
 > [!IMPORTANT]
 > For correct work application needs SSL certificates (_`server.crt`_ and _`server.key`_ files).<br>
 Place SSL certificates in the SPAs/ssl folder
