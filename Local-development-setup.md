@@ -46,7 +46,7 @@ Place SSL certificates in the SPAs/ssl folder
     </details>
 
 
-### Launch
+### Launch application
 
 For debugging purposes, we recommend launching all APIs simultaneously.
 
