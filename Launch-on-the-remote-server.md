@@ -17,7 +17,7 @@ Rename it to the _`.env.local`_ and place it to your remote machine to provide t
 
 #### Configure reverse proxy
 - **Create the required DNS names**<br>
-Configure reverse proxy, based on the services defined in the _`docker-compose.yml`_ file. This alignment is necessary for proper service discovery and communication.
+Create the required DNS names, based on the services defined in the _`docker-compose.yml`_ file. This alignment is necessary for proper service discovery and communication.
 
 - **Update your system’s _`hosts`_ file (on Windows, and similarly on macOS/Linux)**<br>
 So that your DNS names resolve to the correct IP address.
