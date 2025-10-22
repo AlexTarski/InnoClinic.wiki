@@ -25,7 +25,7 @@ Microsoft Visual Studio, JetBrains Rider, etc.
 > For correct work application needs SSL certificates (_`server.crt`_ and _`server.key`_ files).<br>
 Place SSL certificates in the SPAs/ssl folder
 
-#### For certificate generation you can use following instructions:
+**For certificate generation you can use following instructions:**
 - [Linux](https://linuxconfig.org/how-to-generate-a-self-signed-ssl-certificate-on-linux) 
 - [MacOS](https://calvin.my/posts/using-a-self-signed-ssl-cert-on-macos) 
 - Windows 10/11 users can use the generate-cert.ps1 script in repo:
