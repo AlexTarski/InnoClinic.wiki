@@ -4,6 +4,8 @@
 > [!CAUTION]
 > Using this logging approach is mandatory for all our .NET projects.
 
+### How to use
+
 First of all, you need to pass the ILogger interface as a parameter to your class constructor:
 ``` c#
 public AccountService(ILogger<AccountService> logger)
@@ -28,7 +30,19 @@ public async Task<IdentityResult> UpdateSelfCreatedUserAsync(Account user)
 
 You can find all currently available logging methods (with descriptions) in the `Logger` class inside the InnoClinic.Shared project.
 
-### If you want to create a new specific logging method, follow these steps:
+### Logging hierarchy
+
+Range | Area | Description of Events
+-- | -- | --
+1000–1099 | Authorization API | Sign-in, sign-out, token issues, access denied, sending error or   information pages, etc.
+1100–1299 | Profiles and user management | Profile creation, updates, deletions, role assignments, profile   operations, validation errors etc.
+1300–1899 | App core logic | Common category: contains all application workflow logs that are not   covered by the previous categories
+1900–1950 | Diagnostics & debugging | Common trace logs, performance metrics, temporary debug messages, not   covered by previous categories
+1951–1999 | Common logs | Common critical, error, warning, info logs for all projects
+
+
+### Specific logging:
+If you want to create a new specific logging method, follow these steps:
 1. **Review the [table](https://github.com/AlexTarski/InnoClinic/wiki/Logging-hierarchy)** that describes the current hierarchy of logging methods, and define a new `EventId` for your category.
 
 > [!IMPORTANT]
