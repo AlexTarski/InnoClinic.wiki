@@ -10,7 +10,7 @@
 ## C# Naming Convention
 Please, follow the [Microsoft official code convention](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions).
  
-## Here are most important requirements:
+## Most important requirements
 1. Use PascalCase for class and methods names
 2. Use сamelCase for variables and arguments
 3. PascalCase for constants (MagicConstant)
@@ -20,7 +20,7 @@ Please, follow the [Microsoft official code convention](https://learn.microsoft.
 7. Declare all member variables at the top of a class, with static variables at the very top
 8. Use singular names for enums
 
-## General guidelines:
+## General guidelines
 1. All comments shall be written in English
 2. Use XML tags for documenting types and members
 3. Don't comment out code
