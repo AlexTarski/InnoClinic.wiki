@@ -41,7 +41,7 @@ Range | Area | Description of Events
 1951–1999 | Common logs | Common critical, error, warning, info logs for all projects
 
 
-### Specific logging:
+### Specific logging
 If you want to create a new specific logging method, follow these steps:
 1. **Review the [table](https://github.com/AlexTarski/InnoClinic/wiki/Logging-hierarchy)** that describes the current hierarchy of logging methods, and define a new `EventId` for your category.
 
