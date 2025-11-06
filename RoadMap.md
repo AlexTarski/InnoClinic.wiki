@@ -20,9 +20,11 @@
 ## Documents API
 :white_check_mark: Photos storage<br>
 
+## Implement Profiles API
+:white_check_mark: View doctors (as Patient)<br>
+
 # Plans
 ## Implement Profiles API
-- View doctors
 - Create patient’s profile
 - Create doctor’s profile
 - View patient’s profile by patient
