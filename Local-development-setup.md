@@ -9,6 +9,8 @@ Microsoft Visual Studio, JetBrains Rider, etc.
 
 - **Install and configure [Microsoft SQL Server 15+](https://learn.microsoft.com/en-us/sql/database-engine/install-windows/install-sql-server?view=sql-server-ver17)**
 
+- **Install and configure [PostgreSQL 18+](https://www.postgresql.org/download/)**
+
 - **Install and configure MongoDB ([with replication](https://www.mongodb.com/docs/manual/tutorial/deploy-replica-set/))**
 
 - **Install [OpenSSL](https://openssl-library.org/source/)**
