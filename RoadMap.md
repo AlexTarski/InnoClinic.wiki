@@ -22,6 +22,10 @@
 
 ## Implement Profiles API
 :white_check_mark: View doctors (as Patient)<br>
+:white_check_mark: View doctors (as Admin)<br>
+
+## Implement Services API
+:white_check_mark: View services (as Patient)<br>
 
 # Plans
 ## Implement Profiles API
@@ -41,7 +45,6 @@
 - Search doctor by name
 - Search doctor by name (admin)
 - View doctor’s profile (admin)
-- View doctors (admin)
 - Create patient’s profile (admin)
 - Delete patient’s profile
 - Edit patient’s profile
@@ -55,7 +58,6 @@
 - View receptionists
 
 ## Implement Services API
-- View services
 - Create specialization
 - Change specialization’s status
 - Edit specialization
