@@ -62,8 +62,10 @@ After launching all projects you can find them on your next localhost ports (for
 Service name | Port
 -- | --
 Auth API | 10036
-Profiles API | 7036
+Appointments API | 12287
 Documents API | 9096
 Offices API | 8269
+Profiles API | 7036
+Services API | 11398
 Client UI | 4200
 Employee UI | 4300
